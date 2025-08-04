@@ -1,0 +1,121 @@
+{
+  "post": [
+    {
+      "id": "1",
+      "username": "nature_lover",
+      "profilePic": "https://randomuser.me/api/portraits/women/1.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb",
+      "caption": "Peaceful morning by the lake 🌅",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "wildlife_fan",
+          "text": "Stunning view!"
+        },
+        {
+          "user": "sunrise_addict",
+          "text": "My dream spot!"
+        }
+      ],
+      "tags": [
+        "#nature",
+        "#sunrise",
+        "#lake"
+      ]
+    },
+    {
+      "id": "2",
+      "username": "earth_shots",
+      "profilePic": "https://randomuser.me/api/portraits/women/3.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564",
+      "caption": "Mountains calling! 🏔️",
+      "likes": 205,
+      "comments": [
+        {
+          "user": "hiker_dreams",
+          "text": "Take me there!"
+        }
+      ],
+      "tags": [
+        "#mountains",
+        "#travel",
+        "#adventure"
+      ]
+    },
+    {
+      "id": "3",
+      "username": "paw_prints",
+      "profilePic": "https://randomuser.me/api/portraits/men/4.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1546182990-dffeafbe841d",
+      "caption": "Lazy day for this lion 🦁",
+      "likes": 310,
+      "comments": [
+        {
+          "user": "zoo_diary",
+          "text": "King of chill!"
+        }
+      ],
+      "tags": [
+        "#animals",
+        "#lion",
+        "#safari"
+      ]
+    },
+    {
+      "id": "4",
+      "username": "green_escape",
+      "profilePic": "https://randomuser.me/api/portraits/women/5.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+      "caption": "Rainforest vibes 🌿🌧️",
+      "likes": 150,
+      "comments": [
+        {
+          "user": "eco_traveler",
+          "text": "Nature’s perfection!"
+        }
+      ],
+      "tags": [
+        "#forest",
+        "#rain",
+        "#nature"
+      ]
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "1",
+      "username": "nature_lover",
+      "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    {
+      "id": "2",
+      "username": "earth_shots",
+      "profilePic": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    {
+      "id": "3",
+      "username": "paw_prints",
+      "profilePic": "https://randomuser.me/api/portraits/men/4.jpg"
+    },
+    {
+      "id": "4",
+      "username": "green_escape",
+      "profilePic": "https://randomuser.me/api/portraits/women/5.jpg"
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "username": "nature_lover  ",
+    "profilePic": "https://randomuser.me/api/portraits/women/1.jpg"
+  },
+  "Followers": [
+    {
+      "id": "2",
+      "username": "earth_shots"
+    },
+    {
+      "id": "3",
+      "username": "paw_prints"
+    }
+  ]
+}
